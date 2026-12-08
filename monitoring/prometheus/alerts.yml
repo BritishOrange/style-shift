@@ -1,0 +1,11 @@
+groups:
+  - name: credit_model
+    rules:
+      - alert: CreditModelF1Degraded
+        expr: credit_model_f1_drop > 0.05
+        for: 5s
+        labels:
+          severity: warning
+        annotations:
+          summary: "F1 кредитной модели просел больше чем на 0.05"
+          description: "Падение F1 относительно reference равно {{ $value }}."

@@ -43,3 +43,8 @@ node_modules/
 .env
 .env.*
 !.env.example
+
+# Credit monitoring artifacts
+monitoring/reports/
+monitoring/data/
+catboost_info/
